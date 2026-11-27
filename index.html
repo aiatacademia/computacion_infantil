@@ -72,15 +72,6 @@
   .stat .num { font-size: 25px; font-weight: 700; display:block; }
   .stat .label { font-size: 12.5px; color: rgba(255,255,255,0.85); font-weight: 600; }
 
-  .download-btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: #fff; color: var(--sky-dark); font-weight: 800; font-size: 14px;
-    border: none; border-radius: 999px; padding: 12px 22px; cursor: pointer;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.18); text-decoration: none;
-    transition: transform 0.15s ease;
-  }
-  .download-btn:hover { transform: translateY(-2px); }
-
   .hw-strip { max-width: 1100px; margin: -26px auto 0; position: relative; z-index: 2; padding: 0 32px; }
   .hw-strip-inner {
     background: var(--mica); backdrop-filter: blur(20px) saturate(1.4); -webkit-backdrop-filter: blur(20px) saturate(1.4);
@@ -151,6 +142,18 @@
   .unit-hrs { font-size: 12px; font-weight: 800; color: var(--berry-dark); background: rgba(255,92,138,0.10); padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
   .unit-topics { margin: 0; padding-left: 18px; font-size: 13px; color: var(--text); line-height: 1.65; }
   .unit-topics li { margin-bottom: 2px; }
+  .area-tag { display: inline-block; margin: 0 0 12px; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #1B8A50; background: rgba(56,193,114,0.12); }
+  .formula-box { margin-top: 12px; background: #FFF3DA; border: 1px solid rgba(255,177,0,0.35); border-radius: 10px; padding: 12px 14px; }
+  .formula-box h4 { margin: 0 0 8px; font-size: 14px; color: #4A3600; font-family: "Baloo 2", "Nunito", sans-serif; }
+  .formula { margin: 0 0 10px; font-size: 13px; line-height: 1.6; color: #6B4E00; }
+  .formula:last-child { margin-bottom: 0; }
+  .formula b { color: #4A3600; }
+  .eq { display: block; margin: 3px 0; padding: 5px 10px; background: #fff; border-radius: 6px; font-weight: 800; color: var(--sky-dark); }
+  .tools-box { margin-top: 12px; background: #E6F3FF; border: 1px solid rgba(46,163,255,0.30); border-radius: 10px; padding: 12px 14px; }
+  .tools-box h4 { margin: 0 0 8px; font-size: 14px; color: #124A73; font-family: "Baloo 2", "Nunito", sans-serif; }
+  .tools-box ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.65; color: #17496E; }
+  .tools-box b { color: #0E3A5C; }
+  .safety { margin: 12px 0 0; padding: 10px 14px; border-radius: 10px; background: rgba(255,92,138,0.10); border: 1px solid rgba(255,92,138,0.28); font-size: 13px; color: #8A2446; line-height: 1.55; }
 
   .note-box { background: #FFF3DA; border: 1px solid rgba(255,177,0,0.35); border-radius: var(--radius); padding: 16px 20px; margin: 24px 0; font-size: 13.5px; color: #6B4E00; line-height: 1.6; }
   .note-box b { color: #4A3600; }
@@ -186,15 +189,14 @@
         <div>
           <span class="hero-badge">🧒 Cursos libres para niños · 7 a 12 años</span>
           <h1>Computación Infantil</h1>
-          <p class="lead">Un camino de aprendizaje en 3 niveles, con las mismas herramientas que se usan hoy en escuelas de todo el mundo para enseñar tecnología a niños: Scratch, micro:bit, LEGO Education, Arduino, Raspberry Pi, Python y más.</p>
+          <p class="lead">Un camino de aprendizaje en 3 niveles, con las mismas herramientas que se usan hoy en escuelas de todo el mundo para enseñar tecnología a niños: Scratch, micro:bit, LEGO Education, Arduino, Raspberry Pi, Python, microscopio y telescopio digital y más.</p>
         </div>
-        <a class="download-btn" id="downloadBtn" href="#" download="diplomado-programacion-ninos.html">⬇ Descargar esta página</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><span class="num">3</span><span class="label">Niveles</span></div>
-        <div class="stat"><span class="num">30</span><span class="label">Cursos</span></div>
-        <div class="stat"><span class="num">226</span><span class="label">Horas totales</span></div>
-        <div class="stat"><span class="num">6-8h</span><span class="label">Por curso</span></div>
+        <div class="stat"><span class="num">34</span><span class="label">Cursos</span></div>
+        <div class="stat"><span class="num">294</span><span class="label">Horas totales</span></div>
+        <div class="stat"><span class="num">6-20h</span><span class="label">Por curso</span></div>
       </div>
     </div>
   </header>
@@ -210,6 +212,8 @@
       <span class="hw-item"><span class="ic">🔌</span>Arduino</span>
       <span class="hw-item"><span class="ic">🍓</span>Raspberry Pi</span>
       <span class="hw-item"><span class="ic">🖨️</span>Impresora 3D</span>
+      <span class="hw-item"><span class="ic">🔬</span>Microscopio digital</span>
+      <span class="hw-item"><span class="ic">🔭</span>Telescopio digital</span>
       <span class="hw-item"><span class="ic">📊</span>LibreOffice / MS Office</span>
       <span class="hw-item"><span class="ic">🐍</span>Python</span>
       <span class="hw-item"><span class="ic">📱</span>App Inventor (MIT)</span>
@@ -228,13 +232,13 @@
 
   <main>
     <div class="note-box">
-      <b>Nota para madres, padres y docentes:</b> las edades son orientativas; lo importante es el nivel de experiencia previa de cada niño o niña. El diplomado incluye el manejo de los dos sistemas operativos más usados en el mundo, Windows 11 y Linux (Ubuntu), como base antes de pasar a herramientas más especializadas. Todas las herramientas usadas (Scratch, micro:bit, LEGO Education, Arduino, Raspberry Pi, LibreOffice, Teachable Machine, App Inventor, Roblox Studio) son gratuitas, de bajo costo o accesibles para instituciones educativas, y cuentan con versiones o guías pensadas especialmente para el aula. Las prácticas con Arduino y Raspberry Pi deben hacerse siempre con supervisión de un instructor. Se recomienda acompañamiento de un adulto en las unidades de internet seguro y en cualquier actividad que implique publicar contenido en línea.
+      <b>Nota para madres, padres y docentes:</b> las edades son orientativas; lo importante es el nivel de experiencia previa de cada niño o niña. El diplomado incluye el manejo de los dos sistemas operativos más usados en el mundo, Windows 11 y Linux (Ubuntu), como base antes de pasar a herramientas más especializadas. Todas las herramientas usadas (Scratch, micro:bit, LEGO Education, Arduino, Raspberry Pi, LibreOffice, Teachable Machine, App Inventor, Roblox Studio) son gratuitas, de bajo costo o accesibles para instituciones educativas, y cuentan con versiones o guías pensadas especialmente para el aula. Las prácticas con Arduino y Raspberry Pi deben hacerse siempre con supervisión de un instructor. El curso de Tecnologías Emergentes necesita un microscopio digital y un telescopio digital (o un telescopio con cámara), que pueden compartirse por grupo; sus prácticas con telescopio también se hacen con supervisión, y nunca se observa el Sol sin un filtro solar certificado. Los tres cursos de Herramientas de IA (uno por nivel) tienen 20 horas cada uno. Muchas herramientas de IA para público general fijan una edad mínima de uso en sus condiciones; por eso con niños se usan plataformas educativas pensadas para el aula o demostraciones dirigidas por el instructor con la cuenta de la institución, y conviene revisar los términos vigentes de cada herramienta. Se recomienda acompañamiento de un adulto en las unidades de internet seguro y en cualquier actividad que implique publicar contenido en línea.
     </div>
     
     <section class="level-panel active" id="nivel1">
       <div class="level-header">
         <h2>Nivel Inicial (7 a 9 años)</h2>
-        <p>8 cursos · 56 horas</p>
+        <p>9 cursos · 76 horas</p>
       </div>
       <p class="level-desc">Primer contacto con la computadora, el teclado, internet seguro y la programación en bloques, usando herramientas pensadas especialmente para niños que recién comienzan.</p>
       <div class="course-grid">
@@ -365,18 +369,37 @@
             <p class="course-obj">Curso de base que desarrolla la lógica del estudiante a través de patrones, secuencias y acertijos, preparando el pensamiento necesario para programar, con actividades tanto en papel como en pantalla.</p>
             <div class="units-grid"><div class="unit"><div class="unit-head"><span class="unit-title">Patrones y secuencias</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Encontrar el siguiente paso en un patrón</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Resolviendo acertijos</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Juegos de lógica apropiados para la edad</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Pasos para resolver un problema</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Pensamiento computacional explicado con ejemplos cotidianos</li></ul></div></div>
           </div>
+        </details>
+        <details class="course-card">
+          <summary>
+            <span class="course-num">9</span>
+            <span class="course-icon">🤖</span>
+            <span class="course-heading">
+              <span class="course-title">Herramientas de IA I: Descubro la Inteligencia Artificial</span>
+              <span class="course-tool">Code.org (AI for Oceans) · Scratch · Teachable Machine · Experience AI</span>
+            </span>
+            <span class="course-duration">20h</span>
+            <span class="chev">›</span>
+          </summary>
+          <div class="course-body">
+            <span class="area-tag">🧒 Para 7 a 9 años · Se trabaja con la cuenta del aula y con un adulto al lado</span>
+            <p class="course-obj">Las niñas y los niños descubren qué es la inteligencia artificial, dónde la encuentran todos los días y cómo aprende una máquina con ejemplos. Juegan, entrenan modelos sencillos y usan la IA con cuidado y con ayuda de un adulto.</p>
+            <div class="units-grid"><div class="unit"><div class="unit-head"><span class="unit-title">¿Qué es la IA? Máquinas que aprenden</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Qué es la inteligencia artificial y dónde la encontramos: asistentes de voz, cámaras y juegos</li><li>Qué hace bien una persona y qué hace bien una máquina</li><li>Juegos sin pantalla para entender cómo aprende una máquina</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Entreno un modelo en los océanos</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>AI for Oceans de Code.org: entrenar un modelo para reconocer peces y basura</li><li>Datos buenos y datos malos: por qué la IA se equivoca</li><li>Mi primer diario de pruebas</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Scratch con superpoderes de IA</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Extensiones de Scratch: Texto a voz y Traducir</li><li>Programar un personaje que habla y traduce</li><li>Crear un mini cuento interactivo hablado</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Enseño a la computadora a reconocer</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Teachable Machine con el instructor: entrenar con fotos y sonidos</li><li>Probar el modelo con la cámara y mejorarlo con más ejemplos</li><li>Comparar: ¿cuándo acierta y cuándo no?</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">IA segura y mi proyecto final</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>No compartir datos personales y pedir ayuda a un adulto</li><li>Comprobar lo que dice una IA: no siempre tiene la razón</li><li>Proyecto: mi invento con IA presentado a la clase</li></ul></div></div>
+            <div class="tools-box"><h4>🧰 Herramientas de IA del curso</h4><ul><li><b>Code.org: AI for Oceans y Hour of AI:</b> actividades gratuitas para entrenar modelos y conocer la IA, desde 3.º grado y en más de 25 idiomas</li><li><b>Scratch (MIT):</b> bloques con las extensiones Texto a voz y Traducir</li><li><b>Teachable Machine (Google):</b> entrena modelos con imágenes y sonidos sin escribir código de IA</li><li><b>Experience AI (Raspberry Pi Foundation y Google DeepMind):</b> lecciones gratuitas para el instructor, pensadas para edades de 8 a 16 años</li></ul></div>
+            <p class="safety">🛡️ <b>Reglas de oro:</b> no se escriben nombres, direcciones, escuela ni se suben fotos o voces de nadie sin permiso, y siempre se avisa a un adulto si algo en pantalla confunde o incomoda.</p>
+          </div>
         </details></div>
     </section>
     <section class="level-panel" id="nivel2">
       <div class="level-header">
         <h2>Nivel Intermedio (9 a 11 años)</h2>
-        <p>10 cursos · 76 horas</p>
+        <p>11 cursos · 96 horas</p>
       </div>
       <p class="level-desc">El estudiante aprende a manejar bien el sistema operativo Windows 11, construye sus propios videojuegos, páginas web y documentos de oficina, y da sus primeros pasos en un lenguaje de programación de texto real como Python.</p>
       <div class="course-grid">
         <details class="course-card">
           <summary>
-            <span class="course-num">9</span>
+            <span class="course-num">10</span>
             <span class="course-icon">🪟</span>
             <span class="course-heading">
               <span class="course-title">Sistema Operativo I: Windows 11 para Jóvenes Programadores</span>
@@ -392,7 +415,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">10</span>
+            <span class="course-num">11</span>
             <span class="course-icon">🧶</span>
             <span class="course-heading">
               <span class="course-title">Scratch: Variables y Videojuegos</span>
@@ -408,7 +431,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">11</span>
+            <span class="course-num">12</span>
             <span class="course-icon">🤖</span>
             <span class="course-heading">
               <span class="course-title">Robótica con LEGO SPIKE Essential</span>
@@ -424,7 +447,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">12</span>
+            <span class="course-num">13</span>
             <span class="course-icon">🐍</span>
             <span class="course-heading">
               <span class="course-title">Mis Primeros Pasos en Python</span>
@@ -440,7 +463,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">13</span>
+            <span class="course-num">14</span>
             <span class="course-icon">🌐</span>
             <span class="course-heading">
               <span class="course-title">Creando mi Primera Página Web</span>
@@ -456,7 +479,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">14</span>
+            <span class="course-num">15</span>
             <span class="course-icon">📊</span>
             <span class="course-heading">
               <span class="course-title">Herramientas de Oficina para Proyectos Escolares</span>
@@ -472,7 +495,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">15</span>
+            <span class="course-num">16</span>
             <span class="course-icon">🎮</span>
             <span class="course-heading">
               <span class="course-title">Diseño de Videojuegos</span>
@@ -488,7 +511,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">16</span>
+            <span class="course-num">17</span>
             <span class="course-icon">🧠</span>
             <span class="course-heading">
               <span class="course-title">Mi Primer Proyecto de Inteligencia Artificial</span>
@@ -504,7 +527,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">17</span>
+            <span class="course-num">18</span>
             <span class="course-icon">🛰️</span>
             <span class="course-heading">
               <span class="course-title">micro:bit Avanzado</span>
@@ -520,7 +543,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">18</span>
+            <span class="course-num">19</span>
             <span class="course-icon">🧊</span>
             <span class="course-heading">
               <span class="course-title">Diseño e Impresión 3D</span>
@@ -533,18 +556,37 @@
             <p class="course-obj">Curso de diseño 3D con Tinkercad, la herramienta gratuita más usada por escuelas de todo el mundo para iniciar a los niños en el modelado digital, con la posibilidad de imprimir el resultado.</p>
             <div class="units-grid"><div class="unit"><div class="unit-head"><span class="unit-title">Formas básicas en 3D</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Herramientas de Tinkercad</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Diseñando mi objeto</span><span class="unit-hrs">3h</span></div><ul class="unit-topics"><li>Un llavero, una figura o un juguete propio</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">De la pantalla a la impresora</span><span class="unit-hrs">1h</span></div><ul class="unit-topics"><li>Cómo se imprime un diseño en 3D</li></ul></div></div>
           </div>
+        </details>
+        <details class="course-card">
+          <summary>
+            <span class="course-num">20</span>
+            <span class="course-icon">🧪</span>
+            <span class="course-heading">
+              <span class="course-title">Herramientas de IA II: Entreno y Uso la IA</span>
+              <span class="course-tool">Teachable Machine · Machine Learning for Kids · PictoBlox · Google AI Quests</span>
+            </span>
+            <span class="course-duration">20h</span>
+            <span class="chev">›</span>
+          </summary>
+          <div class="course-body">
+            <span class="area-tag">🧒 Para 9 a 11 años · Complementa el curso «Mi Primer Proyecto de Inteligencia Artificial»</span>
+            <p class="course-obj">Las niñas y los niños entrenan sus propios modelos de IA con imágenes, sonidos y texto, los conectan con proyectos de bloques y aprenden a medir si un modelo acierta, por qué se equivoca y cómo mejorarlo.</p>
+            <div class="units-grid"><div class="unit"><div class="unit-head"><span class="unit-title">IA en acción: reconocimiento de imágenes</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Entrenar un modelo con Teachable Machine con categorías propias: objetos y gestos</li><li>Datos de entrenamiento: cantidad, variedad y equilibrio</li><li>Medir cuántas veces acierta el modelo y anotar los resultados</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Machine Learning for Kids con Scratch</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Crear un proyecto de texto que clasifica frases</li><li>Conectar el modelo entrenado con Scratch</li><li>Probar y reentrenar para mejorar</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Misiones con IA</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Google AI Quests: retos del mundo real resueltos con IA</li><li>Hour of AI de Code.org: actividades guiadas</li><li>Conversar en grupo: cuándo la IA ayuda y cuándo no</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Proyectos con bloques en PictoBlox</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Explorar las extensiones de IA de PictoBlox</li><li>Programar un proyecto que reconoce objetos, gestos o dibujos con la cámara</li><li>Reconocimiento de voz y texto a voz</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Sesgos, errores y mi proyecto</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Por qué una IA puede ser injusta: ejemplos de sesgo</li><li>Cómo comprobar y corregir un modelo</li><li>Proyecto: mi clasificador propio presentado con sus resultados</li></ul></div></div>
+            <div class="tools-box"><h4>🧰 Herramientas de IA del curso</h4><ul><li><b>Teachable Machine (Google):</b> entrenar modelos de imágenes, sonidos y poses en el navegador</li><li><b>Machine Learning for Kids:</b> plataforma educativa para entrenar modelos de texto e imágenes y usarlos en Scratch</li><li><b>PictoBlox:</b> programación en bloques con extensiones de IA y robótica</li><li><b>Google AI Quests:</b> misiones interactivas para aprender cómo se usa la IA en problemas reales</li><li><b>Experience AI y Code.org:</b> lecciones gratuitas para el instructor sobre cómo funciona la IA y sus efectos en la sociedad</li></ul></div>
+            <p class="safety">🛡️ <b>Reglas de oro:</b> se trabaja con la cuenta del aula, no se usan fotos de compañeros ni de personas sin permiso, y cada modelo se prueba antes de confiar en él.</p>
+          </div>
         </details></div>
     </section>
     <section class="level-panel" id="nivel3">
       <div class="level-header">
         <h2>Nivel Avanzado (11 a 12 años)</h2>
-        <p>12 cursos · 94 horas</p>
+        <p>14 cursos · 122 horas</p>
       </div>
-      <p class="level-desc">Proyectos más completos: un primer acercamiento a Linux, electrónica programable con Arduino y Raspberry Pi, apps móviles, videojuegos en Roblox Studio, bases de datos, inteligencia artificial y un proyecto final propio.</p>
+      <p class="level-desc">Proyectos más completos: un primer acercamiento a Linux, electrónica programable con Arduino y Raspberry Pi, apps móviles, videojuegos en Roblox Studio, bases de datos, inteligencia artificial, exploración científica con microscopio y telescopio digital y un proyecto final propio.</p>
       <div class="course-grid">
         <details class="course-card">
           <summary>
-            <span class="course-num">19</span>
+            <span class="course-num">21</span>
             <span class="course-icon">🐍</span>
             <span class="course-heading">
               <span class="course-title">Python Intermedio</span>
@@ -560,7 +602,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">20</span>
+            <span class="course-num">22</span>
             <span class="course-icon">📱</span>
             <span class="course-heading">
               <span class="course-title">Mi Primera App Móvil</span>
@@ -576,7 +618,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">21</span>
+            <span class="course-num">23</span>
             <span class="course-icon">🐧</span>
             <span class="course-heading">
               <span class="course-title">Sistema Operativo II: Primeros Pasos en Linux (Ubuntu)</span>
@@ -592,7 +634,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">22</span>
+            <span class="course-num">24</span>
             <span class="course-icon">🔌</span>
             <span class="course-heading">
               <span class="course-title">Mi Primer Proyecto con Arduino</span>
@@ -608,7 +650,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">23</span>
+            <span class="course-num">25</span>
             <span class="course-icon">🍓</span>
             <span class="course-heading">
               <span class="course-title">Mi Primer Proyecto con Raspberry Pi</span>
@@ -624,7 +666,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">24</span>
+            <span class="course-num">26</span>
             <span class="course-icon">🧩</span>
             <span class="course-heading">
               <span class="course-title">Robótica Avanzada: Arduino, Raspberry y LEGO</span>
@@ -640,7 +682,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">25</span>
+            <span class="course-num">27</span>
             <span class="course-icon">🕹️</span>
             <span class="course-heading">
               <span class="course-title">Mis Primeros Scripts en Roblox Studio</span>
@@ -656,7 +698,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">26</span>
+            <span class="course-num">28</span>
             <span class="course-icon">🌐</span>
             <span class="course-heading">
               <span class="course-title">Páginas Web con Estilo</span>
@@ -672,7 +714,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">27</span>
+            <span class="course-num">29</span>
             <span class="course-icon">🗂️</span>
             <span class="course-heading">
               <span class="course-title">Introducción a las Bases de Datos</span>
@@ -688,7 +730,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">28</span>
+            <span class="course-num">30</span>
             <span class="course-icon">🧠</span>
             <span class="course-heading">
               <span class="course-title">Inteligencia Artificial para Jóvenes Creadores</span>
@@ -704,7 +746,49 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">29</span>
+            <span class="course-num">31</span>
+            <span class="course-icon">🔭</span>
+            <span class="course-heading">
+              <span class="course-title">Tecnologías Emergentes, Hardware y Software de Nueva Generación</span>
+              <span class="course-tool">Microscopio digital · telescopio digital · Stellarium · hoja de cálculo</span>
+            </span>
+            <span class="course-duration">8h</span>
+            <span class="chev">›</span>
+          </summary>
+          <div class="course-body">
+            <span class="area-tag">🧒 Para 11 a 12 años · Se usan multiplicaciones y divisiones sencillas</span>
+            <p class="course-obj">Las niñas y los niños aprenden a usar un microscopio digital y un telescopio digital conectados a una computadora o tablet. Con fórmulas sencillas (regla de tres, escala y proporciones) calculan el tamaño real de cosas muy pequeñas y la distancia o el tamaño de cosas muy lejanas, y así conocen cómo se combinan el hardware y el software de nueva generación.</p>
+            <div class="units-grid"><div class="unit"><div class="unit-head"><span class="unit-title">Superpoderes de vista: el microscopio digital</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Conocer las partes del microscopio digital y conectarlo a la computadora</li><li>Tomar fotos y videos de hojas, telas, sal y arena</li><li>Cuidar el equipo y las muestras</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Detectives de medidas: aumento y escala</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Qué es el aumento y cómo calcularlo</li><li>Regla de tres con una regla de referencia para hallar el tamaño real</li><li>Medir en la foto y anotar los datos en una hoja de cálculo</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Mirando el cielo: el telescopio digital</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Partes del telescopio digital y cómo verlo en una pantalla</li><li>Aumento del telescopio: distancia focal del telescopio entre la del ocular</li><li>Explorar el cielo con Stellarium y fotografiar la Luna</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Exploradores de distancias: calcular lo lejano</span><span class="unit-hrs">2h</span></div><ul class="unit-topics"><li>Triángulos semejantes para calcular distancias y tamaños</li><li>Práctica en el patio: calcular la distancia a un poste y comprobarla con una cinta métrica</li><li>Proyecto: mi cuaderno de pequeño científico</li></ul></div></div>
+            <div class="formula-box"><h4>📐 Fórmulas del curso</h4>
+<p class="formula"><b>1. Tamaño real con el microscopio (regla de tres):</b><span class="eq">tamaño real = píxeles del objeto × medida de la regla ÷ píxeles de la regla</span>Ejemplo: una regla de 5 mm mide 200 píxeles en la foto y una hormiga mide 300 píxeles. Entonces 300 × 5 ÷ 200 = 7.5 mm.</p>
+<p class="formula"><b>2. Aumento:</b><span class="eq">aumento = tamaño en pantalla ÷ tamaño real</span>Ejemplo: un grano de arena de 0.5 mm que se ve de 25 mm en la pantalla tiene 25 ÷ 0.5 = 50 aumentos.</p>
+<p class="formula"><b>3. Aumento del telescopio:</b><span class="eq">aumento = distancia focal del telescopio ÷ distancia focal del ocular</span>Ejemplo: 900 mm ÷ 25 mm = 36 aumentos.</p>
+<p class="formula"><b>4. Distancia con triángulos semejantes:</b><span class="eq">distancia = tamaño real × distancia focal ÷ tamaño de la imagen</span>Ejemplo: un poste de 2 m, una cámara con distancia focal de 50 mm y una imagen de 4 mm en el sensor. Entonces 2 m × 50 ÷ 4 = 25 m, ¡y se comprueba con una cinta métrica!</p></div>
+            <p class="safety">⚠️ <b>Seguridad:</b> las prácticas con telescopio se hacen siempre con un adulto o instructor. Nunca se debe mirar al Sol con un telescopio, ni siquiera un instante, salvo con un filtro solar certificado instalado y supervisado por el instructor.</p>
+          </div>
+        </details>
+        <details class="course-card">
+          <summary>
+            <span class="course-num">32</span>
+            <span class="course-icon">✨</span>
+            <span class="course-heading">
+              <span class="course-title">Herramientas de IA III: Creo con IA de Forma Responsable</span>
+              <span class="course-tool">Machine Learning for Kids · PictoBlox · asistentes de IA educativos · Experience AI</span>
+            </span>
+            <span class="course-duration">20h</span>
+            <span class="chev">›</span>
+          </summary>
+          <div class="course-body">
+            <span class="area-tag">🧒 Para 11 a 12 años · Complementa el curso «Inteligencia Artificial para Jóvenes Creadores»</span>
+            <p class="course-obj">Las niñas y los niños entienden cómo funciona un asistente de IA, aprenden a preguntar bien y a comprobar las respuestas, y crean un proyecto propio con IA aplicando reglas de privacidad, honestidad y respeto.</p>
+            <div class="units-grid"><div class="unit"><div class="unit-head"><span class="unit-title">Cómo funciona un asistente de IA</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Qué es un modelo de lenguaje: aprende a predecir palabras a partir de ejemplos</li><li>Demostración dirigida por el instructor con la cuenta de la institución</li><li>Por qué puede inventar datos: las «alucinaciones»</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Preguntar bien: el arte del prompt</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Dar contexto, pedir pasos y pedir ejemplos</li><li>Comparar respuestas ante la misma pregunta con distintas instrucciones</li><li>Diario de instrucciones: cuál funcionó mejor y por qué</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Verifico, cito y aprendo</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Comprobar los datos de una respuesta con dos fuentes confiables</li><li>Usar la IA como tutora que explica, no como quien hace la tarea</li><li>Practicar con un tutor de IA educativo, con un adulto al lado</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">Creo con IA: modelos, voz e imágenes</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Entrenar un clasificador con Machine Learning for Kids y usarlo en Scratch o Python</li><li>Proyecto en PictoBlox con reconocimiento de voz o de imágenes</li><li>Imágenes y voces creadas por IA: cómo reconocerlas y por qué avisar cuando se usan</li></ul></div><div class="unit"><div class="unit-head"><span class="unit-title">IA responsable y proyecto final</span><span class="unit-hrs">4h</span></div><ul class="unit-topics"><li>Privacidad: qué datos no se comparten nunca</li><li>Sesgos, derechos de autor y contenido falso (deepfakes)</li><li>Proyecto: una solución con IA para un problema de mi escuela o comunidad, con su ficha de uso responsable</li></ul></div></div>
+            <div class="tools-box"><h4>🧰 Herramientas de IA del curso</h4><ul><li><b>Machine Learning for Kids:</b> entrenar modelos y usarlos en Scratch o Python</li><li><b>PictoBlox:</b> proyectos con extensiones de IA, voz y visión</li><li><b>Asistentes de IA educativos (como Khanmigo):</b> tutor de IA diseñado para estudiantes, según disponibilidad y reglas de cada plataforma y con adulto acompañante</li><li><b>Asistente de IA general:</b> solo en demostraciones del instructor con la cuenta de la institución</li><li><b>Experience AI (Raspberry Pi Foundation y Google DeepMind):</b> recursos gratuitos del instructor sobre IA generativa, sesgos y sociedad</li></ul></div>
+            <p class="safety">🛡️ <b>Reglas de oro:</b> muchos asistentes de IA para público general tienen una edad mínima en sus condiciones de uso, por eso aquí solo se usan en demostraciones del instructor. Nadie comparte datos personales, y todo lo que dice una IA se revisa antes de usarlo.</p>
+          </div>
+        </details>
+        <details class="course-card">
+          <summary>
+            <span class="course-num">33</span>
             <span class="course-icon">🚀</span>
             <span class="course-heading">
               <span class="course-title">Proyecto Integrador: Mi App o Videojuego Final</span>
@@ -720,7 +804,7 @@
         </details>
         <details class="course-card">
           <summary>
-            <span class="course-num">30</span>
+            <span class="course-num">34</span>
             <span class="course-icon">🤖</span>
             <span class="course-heading">
               <span class="course-title">Proyecto Integrador de Robótica</span>
@@ -749,7 +833,7 @@
   </main>
 
   <footer>
-    Diplomado de Programación para Niños <span class="dot">●</span> 3 niveles · 30 cursos · 226 horas <span class="dot2">●</span> Herramientas educativas usadas a nivel mundial
+    Diplomado de Programación para Niños <span class="dot">●</span> 3 niveles · 34 cursos · 294 horas <span class="dot2">●</span> Herramientas educativas usadas a nivel mundial
   </footer>
 
 <script>
@@ -761,20 +845,6 @@
   }
   tabs.forEach(t => t.addEventListener('click', () => activate(t.dataset.target)));
   activate(tabs[0].dataset.target);
-
-  document.getElementById('downloadBtn').addEventListener('click', function(e) {
-    e.preventDefault();
-    const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-    const blob = new Blob([htmlContent], { type: 'text/html' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'diplomado-programacion-ninos.html';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
-  });
 </script>
 
 
